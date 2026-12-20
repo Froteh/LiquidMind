@@ -1,0 +1,9 @@
+{
+  "appId": "com.froteh.liquidmind",
+  "appName": "LiquidMind",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0D0E10"
+  }
+}
