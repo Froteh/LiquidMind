@@ -1,0 +1,67 @@
+/* ==========================================================================
+   LIQUID GLASS MONOCHROME — DESIGN TOKENS
+   Независимый токен-слой UI-кита. Не зависит от React, Vite или Tailwind.
+   Подключение: @import "./styles/tokens.css";
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* ---- Graphite (глубокий фон) ---- */
+  --graphite-950: #08090b;
+  --graphite-900: #0d0e10;
+  --graphite-850: #111317;
+  --graphite-800: #16181c;
+  --graphite-700: #1d2025;
+  --graphite-600: #262a30;
+
+  /* ---- Silver (серебро и белый) ---- */
+  --silver-0: #ffffff;
+  --silver-100: #f5f7f9;
+  --silver-200: #e3e7eb;
+  --silver-300: #cbd1d7;
+  --silver-400: #a7aeb6;
+  --silver-500: #878e97;
+  --silver-600: #6a717a;
+
+  /* ---- Semantic ---- */
+  --bg: var(--graphite-900);
+  --surface: var(--graphite-850);
+  --text-primary: #f3f5f7;
+  --text-secondary: #a6adb5;
+  --text-muted: #7c838c;
+
+  /* ---- Liquid glass ---- */
+  --glass-blur: 28px;
+  --glass-saturate: 140%;
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-border-strong: rgba(255, 255, 255, 0.18);
+  --glass-highlight: rgba(255, 255, 255, 0.28);
+  --glass-inner: rgba(255, 255, 255, 0.05);
+  --glass-tint-top: rgba(255, 255, 255, 0.13);
+  --glass-tint-mid: rgba(255, 255, 255, 0.04);
+  --glass-shadow: rgba(0, 0, 0, 0.55);
+
+  /* ---- Radii ---- */
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 36px;
+  --radius-pill: 999px;
+
+  /* ---- Motion ---- */
+  --ease-glass: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 160ms;
+  --duration: 260ms;
+
+  /* ---- Type ---- */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Fira Code", Menlo,
+    Consolas, monospace;
+
+  /* ---- Layout ---- */
+  --content-max: 1180px;
+}
