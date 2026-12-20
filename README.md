@@ -1,4 +1,4 @@
-# ngram/wasm — самообучающаяся языковая модель в браузере
+# LiquidMind — самообучающаяся языковая модель в браузере
 
 Монохромный open-source проект на **Rust (WebAssembly) + TypeScript + Vite**:
 контекстная N-граммная модель, которая обучается на вашей переписке прямо
@@ -237,4 +237,4 @@ import "./styles/liquid-glass.css";
 
 ## 7. Лицензия
 
-MIT © ngram/wasm
+MIT © LiquidMind
